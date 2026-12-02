@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130" role="img" aria-label="AI-101 ML Assignment Footer Banner">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F09819"/>
+      <stop offset="50%" stop-color="#FF512F"/>
+      <stop offset="100%" stop-color="#DD2476"/>
+    </linearGradient>
+    <filter id="footerShadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Soft translucent back wave along the top edge -->
+  <path fill="url(#footerGrad)" fill-opacity="0.28"
+        d="M0,42 C200,8 420,58 650,24 C880,-6 1040,48 1200,20 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,42 C200,8 420,58 650,24 C880,-6 1040,48 1200,20 L1200,130 L0,130 Z;
+              M0,22 C210,56 430,8 660,42 C890,68 1050,10 1200,40 L1200,130 L0,130 Z;
+              M0,42 C200,8 420,58 650,24 C880,-6 1040,48 1200,20 L1200,130 L0,130 Z"/>
+  </path>
+
+  <!-- Secondary shimmer wave along the top edge -->
+  <path fill="url(#footerGrad)" fill-opacity="0.45"
+        d="M0,26 C220,58 430,10 640,40 C860,68 1040,14 1200,36 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,26 C220,58 430,10 640,40 C860,68 1040,14 1200,36 L1200,130 L0,130 Z;
+              M0,46 C230,12 440,56 650,22 C870,-4 1030,52 1200,22 L1200,130 L0,130 Z;
+              M0,26 C220,58 430,10 640,40 C860,68 1040,14 1200,36 L1200,130 L0,130 Z"/>
+  </path>
+
+  <!-- Primary solid gradient body with smooth top wave -->
+  <path fill="url(#footerGrad)"
+        d="M0,38 C210,6 420,56 640,28 C860,2 1030,50 1200,28 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,38 C210,6 420,56 640,28 C860,2 1030,50 1200,28 L1200,130 L0,130 Z;
+              M0,28 C200,58 410,12 630,42 C850,66 1020,16 1200,44 L1200,130 L0,130 Z;
+              M0,38 C210,6 420,56 640,28 C860,2 1030,50 1200,28 L1200,130 L0,130 Z"/>
+  </path>
+
+  <!-- Centered attribution line inside solid wave body -->
+  <g filter="url(#footerShadow)" text-anchor="middle" fill="#FFFFFF"
+     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="92" font-size="17.5" font-weight="600" letter-spacing="0.3">
+      Muhammad Arham Rizwan  |  University of Lahore  |  BS Robotics and AI
+    </text>
+  </g>
+</svg>
