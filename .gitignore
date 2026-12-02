@@ -1,0 +1,29 @@
+# Ignore actual dataset files and caches inside any task's data/ directory,
+# while explicitly keeping each task's data/README.md submission file.
+**/data/*
+!**/data/README.md
+**/data/**/
+!**/data/*/
+
+# Ignore intermediate training corpora / SentencePiece artifacts / local model weights
+spm_models/
+t5_xsum_best/
+*.pt
+*.pth
+*.h5
+*.pkl
+*.safetensors
+*.bin
+*.zip
+*.tar.gz
+*.csv
+*.xls
+*.xlsx
+*.jpg
+*.jpeg
+
+# Python environment & Jupyter caches
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
